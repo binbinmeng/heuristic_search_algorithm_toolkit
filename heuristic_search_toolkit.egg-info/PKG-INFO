@@ -1,0 +1,20 @@
+Metadata-Version: 2.4
+Name: heuristic-search-toolkit
+Version: 1.0.0
+Summary: A comprehensive toolkit for heuristic search algorithms
+Author: AI Assistant
+Keywords: search,pathfinding,a-star,dijkstra,heuristic,algorithm
+Classifier: Programming Language :: Python :: 3
+Classifier: License :: OSI Approved :: MIT License
+Classifier: Operating System :: OS Independent
+Classifier: Topic :: Scientific/Engineering :: Artificial Intelligence
+Classifier: Topic :: Software Development :: Libraries :: Python Modules
+Requires-Python: >=3.7
+Requires-Dist: numpy>=1.21.0
+Requires-Dist: matplotlib>=3.5.0
+Dynamic: author
+Dynamic: classifier
+Dynamic: keywords
+Dynamic: requires-dist
+Dynamic: requires-python
+Dynamic: summary
